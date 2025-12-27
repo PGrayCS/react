@@ -40,11 +40,11 @@ module.exports = {
   // and then enable some React specific ones.
   rules: {
     'ft-flow/array-style-complex-type': [OFF, 'verbose'],
-    'ft-flow/array-style-simple-type': [OFF, 'verbose'], // TODO should be WARNING
+    'ft-flow/array-style-simple-type': [WARNING, 'verbose'],
     'ft-flow/boolean-style': ERROR,
     'ft-flow/no-dupe-keys': ERROR,
     'ft-flow/no-primitive-constructor-types': ERROR,
-    'ft-flow/no-types-missing-file-annotation': OFF, // TODO should be ERROR
+    'ft-flow/no-types-missing-file-annotation': ERROR,
     'ft-flow/no-unused-expressions': ERROR,
     // 'ft-flow/no-weak-types': WARNING,
     // 'ft-flow/require-valid-file-annotation': ERROR,
